@@ -190,7 +190,7 @@ To enable transactional email delivery via the Supabase Edge Function:
 ---
 
 ## 👩‍💻 Developer & Contact Details
-
+Dev and web
 Developed and maintained with ❤️ by **Arshi Khan**.
 
 - **Developer**: Arshi Khan
