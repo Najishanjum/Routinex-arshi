@@ -209,4 +209,4 @@ Developed and maintained with ❤️ by **Arshi Khan**.
 This project is licensed under the **MIT License**.
 
 project is approvd
-    jnn 
+    jnn hhunn
